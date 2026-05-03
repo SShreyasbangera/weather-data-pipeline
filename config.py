@@ -1,5 +1,7 @@
-API_KEY = "YOUR_API_KEY"
-CITY = "Bangalore"
+import os
+
+API_KEY = os.getenv("API_KEY")
+CITIES = ["Bangalore", "Mumbai", "Delhi", "Chennai"]
 
 DB_CONFIG = {
     "host": "localhost",

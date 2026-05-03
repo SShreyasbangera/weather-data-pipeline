@@ -1,22 +1,11 @@
 from fetch_weather import fetch_weather
 from db import insert_weather
-from datetime import datetime
 
 def main():
-    try:
-        data = fetch_weather()
-        insert_weather(data)
+    data_list = fetch_weather()
+    insert_weather(data_list)
 
-        with open("logs.txt", "a") as f:
-            f.write(f"{datetime.now()} - SUCCESS - {data}\n")
-
-        print("✅ Data inserted successfully!")
-
-    except Exception as e:
-        with open("logs.txt", "a") as f:
-            f.write(f"{datetime.now()} - ERROR - {str(e)}\n")
-
-        print("❌ Error occurred:", e)
+    print("✅ Data inserted for all cities!")
 
 if __name__ == "__main__":
     main()
