@@ -1,4 +1,4 @@
-API_KEY = "ae34978ee3f5db483fec37dbb6011c21"
+API_KEY = "YOUR_API_KEY"
 CITY = "Bangalore"
 
 DB_CONFIG = {
